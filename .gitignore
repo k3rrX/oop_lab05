@@ -1,0 +1,59 @@
+# Compiled files
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+build_tests/
+Debug/
+Release/
+x64/
+x86/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.suo
+*.user
+*.aps
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Dependencies
+_CPack_Packages/
+*.deb
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Executables
+lab05_demo
+lab05_program
+test_*
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Temp files
+*.tmp
+*.temp
+
+# Google Test binaries
+googletest/
+_gtest/
+_gmock/
+
+# Personal files
+*.bat
+simple_check*
